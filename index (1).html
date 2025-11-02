@@ -1,0 +1,336 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Phiona Physio — Get Back to Living Pain-Free</title>
+  <meta name="description" content="Personalized physiotherapy that restores movement, relieves pain, and helps you avoid surgery. Free assessment. Book online." />
+  <meta name="author" content="Phiona Physio" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    /* small custom styles */
+    .hero-bg { background: linear-gradient(90deg, rgba(6,95,70,0.06), rgba(12,70,164,0.04)); }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MedicalBusiness",
+    "name": "Phiona Physio",
+    "url": "https://yourdomain.com",
+    "logo": "https://yourdomain.com/logo.png",
+    "description": "Personalized physiotherapy that restores movement and relieves pain without pills or surgery.",
+    "telephone": "+1-555-555-5555",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "123 Main St",
+      "addressLocality": "Your City",
+      "addressRegion": "Your State",
+      "postalCode": "00000",
+      "addressCountry": "Your Country"
+    }
+  }
+  </script>
+</head>
+<body class="antialiased text-slate-800">
+  <!-- NAV -->
+  <header class="bg-white shadow-sm">
+  <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+    <div class="flex items-center gap-4">
+      <!-- 🔹 UPDATED LOGO -->
+      <a href="#">
+        <img src="IMG_3867.jpg" alt="Phiona Physio logo" class="h-12 w-auto">
+      </a>
+      <!-- 🔹 END LOGO -->
+      
+      <div>
+        <a href="#" class="text-xl font-extrabold">Phiona Physio</a>
+        <div class="text-xs text-slate-500">Your trusted path to digital recovery.</div>
+      </div>
+    </div>
+
+      <nav class="hidden md:flex items-center gap-6 text-sm">
+        <a href="#services" class="hover:underline">Services</a>
+        <a href="#process" class="hover:underline">How It Works</a>
+        <a href="#team" class="hover:underline">Our Team</a>
+        <a href="#reviews" class="hover:underline">Reviews</a>
+        <a href="#contact" class="bg-emerald-600 text-white px-4 py-2 rounded shadow">Book Free Assessment</a>
+      </nav>
+      <button class="md:hidden" id="navToggle">☰</button>
+    </div>
+    <div id="mobileNav" class="hidden md:hidden bg-white px-6 pb-4">
+      <a href="#services" class="block py-2">Services</a>
+      <a href="#process" class="block py-2">How It Works</a>
+      <a href="#team" class="block py-2">Our Team</a>
+      <a href="#reviews" class="block py-2">Reviews</a>
+      <a href="#contact" class="block py-2 font-semibold">Book Free Assessment</a>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <main>
+    <section class="hero-bg py-16">
+      <div class="max-w-6xl mx-auto px-6 grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+        <div>
+          <h1 class="text-4xl md:text-5xl font-extrabold leading-tight">Get Back to Living Pain‑Free — Without Pills or Surgery</h1>
+          <p class="mt-4 text-slate-700 text-lg">Personalized physiotherapy that restores movement, relieves pain, and gets you back to the life you love. Fast results, one-on-one care, evidence-based plans.</p>
+
+          <div class="mt-6 flex flex-col sm:flex-row gap-3">
+            <a href="#contact" class="inline-block bg-emerald-600 text-white px-6 py-3 rounded-lg shadow-md font-semibold">Book Your Free Assessment</a>
+            <a href="#services" class="inline-block border border-emerald-600 text-emerald-600 px-6 py-3 rounded-lg font-medium">See Our Services</a>
+          </div>
+
+          <ul class="mt-6 grid grid-cols-1 sm:grid-cols-3 gap-2 text-sm text-slate-600">
+            <li>✔ Fast pain relief without medication</li>
+            <li>✔ Tailored plans for real life</li>
+            <li>✔ Avoid unnecessary surgery</li>
+          </ul>
+
+          <div class="mt-6 text-xs text-slate-500">📞 Call us: <a href="tel:+916239018219" class="text-emerald-600">+916239018219</a></div>
+        </div>
+
+        <div class="bg-white rounded-2xl p-6 shadow-lg">
+          <form id="bookingForm" class="space-y-4">
+            <h3 class="text-xl font-bold">Claim Your FREE Assessment</h3>
+            <p class="text-sm text-slate-600">Limited slots — we evaluate your pain, explain the cause, and give a clear plan.</p>
+
+            <div>
+              <label class="text-sm">Full name</label>
+              <input required name="name" class="w-full mt-1 px-3 py-2 border rounded" placeholder="Jane Doe">
+            </div>
+            <div>
+              <label class="text-sm">Phone</label>
+              <input required name="phone" class="w-full mt-1 px-3 py-2 border rounded" placeholder="+1 555 555 5555">
+            </div>
+            <div>
+              <label class="text-sm">What hurts most?</label>
+              <input name="issue" class="w-full mt-1 px-3 py-2 border rounded" placeholder="Lower back, knee, neck...">
+            </div>
+            <div class="flex gap-2">
+              <input type="date" name="date" class="px-3 py-2 border rounded" />
+              <select name="time" class="px-3 py-2 border rounded">
+                <option>6AM</option>
+                <option>7AM</option>
+                <option>8AM</option>
+                <option>9AM</option>
+                <option>5PM</option>
+                <option>6PM</option>
+                <option>7PM</option>
+                <option>8PM</option>
+                <option>10PM</option>
+              </select>
+            </div>
+
+            <button type="submit" class="w-full bg-emerald-600 text-white py-3 rounded font-semibold">Request Free Assessment</button>
+            <p class="text-xs text-slate-500">We respect your privacy. No spam. We call to confirm your slot.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROBLEM -->
+    <section id="problem" class="max-w-6xl mx-auto px-6 py-12">
+      <div class="grid md:grid-cols-2 gap-8 items-center">
+        <div>
+          <h2 class="text-2xl font-extrabold">Still living with pain that just won't go away?</h2>
+          <p class="mt-4 text-slate-700">You’ve tried painkillers, rest, and maybe even injections — but the pain keeps coming back. It limits how you sit, sleep, work and play. Often the real cause is ignored while only symptoms are treated.</p>
+
+          <ul class="mt-4 space-y-2 text-slate-600">
+            <li>• Pain that stops you from exercising or playing with your kids</li>
+            <li>• Recurring back, neck, knee, shoulder pain after short relief</li>
+            <li>• Feeling told "you'll have to live with it" — but there are better options</li>
+          </ul>
+
+          <a href="#contact" class="mt-6 inline-block bg-emerald-50 text-emerald-700 px-4 py-2 rounded">Find out what's causing it →</a>
+        </div>
+        <div class="p-6 bg-emerald-50 rounded-lg">
+          <img src="https://borgenproject.org/wp-content/uploads/Digital-Health-in-Developing-Nations-705x470.jpg" alt="Therapist with patient" class="rounded-lg w-full">
+        </div>
+      </div>
+    </section>
+
+    <!-- SOLUTION & BENEFITS -->
+    <section id="services" class="bg-white border-t py-12">
+      <div class="max-w-6xl mx-auto px-6">
+        <h2 class="text-3xl font-extrabold">Our Proven Physiotherapy Method</h2>
+        <p class="mt-3 text-slate-600">We don't just mask symptoms. We find the root cause and build a plan around your goals — whether it's pain-free sleep, returning to sport, or lifting your kids without fear.</p>
+
+        <div class="mt-8 grid md:grid-cols-3 gap-6">
+          <div class="p-6 rounded-lg shadow-sm">
+            <h3 class="font-semibold">Orthopedic Rehab</h3>
+            <p class="mt-2 text-sm text-slate-600">Personalized programs for back, knee, shoulder and joint pain that repair strength & movement.</p>
+          </div>
+          <div class="p-6 rounded-lg shadow-sm">
+            <h3 class="font-semibold">Sports Injury Recovery</h3>
+            <p class="mt-2 text-sm text-slate-600">Return to sport faster with targeted rehab, load progression, and movement retraining.</p>
+          </div>
+          <div class="p-6 rounded-lg shadow-sm">
+            <h3 class="font-semibold">Post-Operative Rehab</h3>
+            <p class="mt-2 text-sm text-slate-600">Safe, effective plans to regain mobility and strength after surgery.</p>
+          </div>
+          <div class="p-6 rounded-lg shadow-sm">
+            <h3 class="font-semibold">Weight Loss Rehab</h3>
+            <p class="mt-2 text-sm text-slate-600">Guided physiotherapy-based programs to improve mobility, boost metabolism, and safely lose weight.</p>
+          </div>
+          <div class="p-6 rounded-lg shadow-sm">
+            <h3 class="font-semibold">Women’s Health</h3>
+            <p class="mt-2 text-sm text-slate-600">Specialized care for prenatal, postnatal recovery, and pelvic floor health to support women’s wellness.</p>
+          </div>
+          <div class="p-6 rounded-lg shadow-sm">
+            <h3 class="font-semibold">Geriatric Rehab</h3>
+            <p class="mt-2 text-sm text-slate-600">Gentle, effective rehab for seniors to maintain balance, independence, and quality of life.</p>
+          </div>
+        </div>
+
+        <div class="mt-8 grid md:grid-cols-3 gap-6">
+          <div class="p-6 rounded-lg bg-emerald-50">
+            <h4 class="font-bold">Benefit: Avoid Surgery</h4>
+            <p class="text-sm text-slate-600 mt-2">Many patients reduce pain and improve function enough to postpone or avoid surgery.</p>
+          </div>
+          <div class="p-6 rounded-lg bg-emerald-50">
+            <h4 class="font-bold">Benefit: Reduce Medication</h4>
+            <p class="text-sm text-slate-600 mt-2">We focus on natural, movement-based relief to limit reliance on pain meds.</p>
+          </div>
+          <div class="p-6 rounded-lg bg-emerald-50">
+            <h4 class="font-bold">Benefit: Fast Functional Gains</h4>
+            <p class="text-sm text-slate-600 mt-2">Practical outcomes: lift, walk, squat and play the way you used to.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROCESS -->
+    <section id="process" class="max-w-6xl mx-auto px-6 py-12">
+      <h2 class="text-3xl font-extrabold text-center">How It Works</h2>
+      <div class="mt-8 grid md:grid-cols-3 gap-6">
+        <div class="p-6 text-center border rounded-lg">
+          <div class="text-4xl font-bold text-emerald-600">1</div>
+          <h3 class="mt-4 font-semibold">Book Free Assessment</h3>
+          <p class="mt-2 text-sm text-slate-600">We listen to your history, do hands-on testing and explain the cause.</p>
+        </div>
+        <div class="p-6 text-center border rounded-lg">
+          <div class="text-4xl font-bold text-emerald-600">2</div>
+          <h3 class="mt-4 font-semibold">Personalized Plan</h3>
+          <p class="mt-2 text-sm text-slate-600">A clear plan with short-term wins and long-term progress markers.</p>
+        </div>
+        <div class="p-6 text-center border rounded-lg">
+          <div class="text-4xl font-bold text-emerald-600">3</div>
+          <h3 class="mt-4 font-semibold">Get Back to Living</h3>
+          <p class="mt-2 text-sm text-slate-600">Progress, confidence and a life with fewer limitations.</p>
+        </div>
+      </div>
+    </section>
+
+<!-- TEAM / AUTHORITY -->
+<section id="team" class="bg-gradient-to-b from-indigo-100 via-white to-amber-50 border-t py-20 font-[Poppins]">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+  <div class="max-w-6xl mx-auto px-6 text-center">
+    <h2 class="text-5xl font-[Playfair Display] font-bold text-indigo-700 tracking-tight">
+      Meet <span class="text-emerald-600">Our Clinicians</span>
+    </h2>
+    <p class="mt-6 text-slate-600 max-w-2xl mx-auto text-lg leading-relaxed">
+      <span class="font-semibold text-purple-700">Highly qualified, compassionate, and globally certified</span> — our clinicians bring deep expertise in manual therapy, pediatric, and orthopedic rehabilitation.
+      With years of hands-on experience, they empower patients to move freely, live confidently, and achieve lasting results.
+    </p>
+
+    <div class="mt-16 flex flex-col md:flex-row items-center md:items-start gap-10 justify-center">
+      <!-- Clinician Card -->
+      <div class="flex flex-col md:flex-row gap-8 p-8 rounded-3xl shadow-xl border bg-white/80 backdrop-blur-xl hover:shadow-2xl hover:scale-[1.02] transition-all duration-300 max-w-2xl">
+        <img 
+          src="1000000947.jpg" 
+          alt="Dr. Parisha" 
+          class="w-36 h-36 rounded-full object-cover ring-4 ring-indigo-200 shadow-md mx-auto md:mx-0"
+        >
+        <div class="text-center md:text-left">
+          <h3 class="text-3xl font-[Playfair Display] font-bold text-purple-800 mb-1">Dr. Parisha, BPT, MIAP</h3>
+          <p class="text-sm text-emerald-700 font-medium mb-4 tracking-wide uppercase">Senior Physiotherapist</p>
+          <p class="text-slate-700 leading-relaxed text-[15px]">
+            <strong>Holder of multiple international certifications</strong> in manual therapy, pediatric, and orthopedic rehabilitation.<br><br>
+            <strong>Years of hands-on experience</strong> helping patients regain independence and improve quality of life.<br><br>
+            <strong>Committed to empowering patients</strong> with knowledge, confidence, and long-term results.
+          </p>
+        </div>
+      </div>
+    </section>
+    
+    <!-- REVIEWS -->
+    <section id="reviews" class="max-w-6xl mx-auto px-6 py-12">
+      <h2 class="text-2xl font-extrabold text-center">Real Patients. Real Results.</h2>
+      <div class="mt-8 grid md:grid-cols-3 gap-6">
+        <blockquote class="p-6 border rounded-lg">"After 6 weeks I can finally sleep without back pain — I feel like myself again."<div class="text-sm mt-3 font-semibold">— Neha M.</div></blockquote>
+        <blockquote class="p-6 border rounded-lg">"Knee pain stopped me running. Now I'm back to 5k and feeling strong."<div class="text-sm mt-3 font-semibold">— Karan K.</div></blockquote>
+        <blockquote class="p-6 border rounded-lg">"They explained exactly why my neck kept hurting. The exercises actually worked."<div class="text-sm mt-3 font-semibold">— Priya M.</div></blockquote>
+      </div>
+    </section>
+
+    <!-- CONTACT / FOOTER -->
+    <footer id="contact" class="bg-slate-50 border-t py-12">
+      <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-6">
+        <div>
+          <h3 class="text-xl font-extrabold">Book Your Free Assessment</h3>
+          <p class="mt-2 text-slate-600">Fill the form or call us and we'll find the fastest slot for you.</p>
+
+          <form id="contactForm" class="mt-4 space-y-3">
+            <input name="name" placeholder="Full name" class="w-full px-3 py-2 border rounded" required>
+            <input name="phone" placeholder="Phone" class="w-full px-3 py-2 border rounded" required>
+            <textarea name="message" placeholder="Tell us about your pain" class="w-full px-3 py-2 border rounded"></textarea>
+            <button class="bg-emerald-600 text-white px-4 py-2 rounded">Request Assessment</button>
+          </form>
+
+          <div class="mt-6 text-sm text-slate-600">
+            <div>📞 <a href="tel:+916239018219" class="text-emerald-600">+916239018219</a></div>
+            <div>🕒 Everyday: 6AM-11PM</div>
+          </div>
+        </div>
+
+        <div>
+  <h4 class="font-semibold">Stay Connected</h4>
+  <p class="mt-3 text-sm text-slate-600">
+    Reach out anytime — we’re here to help you get back to living pain-free.
+  </p>
+
+  <div class="mt-6 space-y-3 text-sm text-slate-600">
+    <div class="flex items-center gap-2">
+      <span>📞</span>
+      <a href="tel:+916239018219" class="text-emerald-600 font-medium">+91 62390 18219</a>
+    </div>
+    </div>
+    <div class="flex items-center gap-2">
+      <span>✉️</span>
+      <a href="mailto:phionaphysio@gmail.com" class="text-emerald-600 font-medium">phionaphysio@gmail.com</a>
+    </div>
+  </div>
+
+  <div class="mt-6 p-4 bg-emerald-50 rounded-lg text-sm text-slate-700">
+    💡 Tip: Book your free assessment now and get a personalized plan for faster recovery!
+  </div>
+</div>
+
+      <div class="mt-10 border-t pt-6 text-center text-sm text-slate-500">© <span id="year"></span> Phiona Physio — All rights reserved.</div>
+    </footer>
+  </main>
+
+  <script>
+    // Small interactive bits
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    document.getElementById('navToggle').addEventListener('click', function(){
+      var m = document.getElementById('mobileNav');
+      m.classList.toggle('hidden');
+    });
+
+    // Fake booking handler (replace with real endpoint)
+    document.getElementById('bookingForm').addEventListener('submit', function(e){
+      e.preventDefault();
+      alert('Thanks! We received your request. We will call to confirm your free assessment.');
+      this.reset();
+    });
+
+    document.getElementById('contactForm').addEventListener('submit', function(e){
+      e.preventDefault();
+      alert('Thanks! We received your message. We will contact you shortly.');
+      this.reset();
+    });
+  </script>
+</body>
+</html>
